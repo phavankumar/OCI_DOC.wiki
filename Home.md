@@ -7,4 +7,4 @@ Go to https://code.visualstudio.com/download.
 
 ## **Step 3**: Enabling GitHub Copilot Through VSCode IDE (Using Plugin).
 
-##** Step 4:** Setting up the OCI account
+## **Step 4:** Setting up the OCI account.
